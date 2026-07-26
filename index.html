@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stockholm Mobility Pulse</title>
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="panel">
+      <h1>Stockholm Mobility Pulse</h1>
+      <p class="subtitle">
+        A synthetic 24-hour view of how commuter traffic breathes in and out
+        of Stockholm's metro, rail, ferry and bus network.
+      </p>
+      <div id="day-selector">
+        <button data-day="Mon" class="day-btn active">Mon</button>
+        <button data-day="Tue" class="day-btn">Tue</button>
+        <button data-day="Wed" class="day-btn">Wed</button>
+        <button data-day="Thu" class="day-btn">Thu</button>
+        <button data-day="Fri" class="day-btn">Fri</button>
+        <button data-day="Sat" class="day-btn weekend">Sat</button>
+        <button data-day="Sun" class="day-btn weekend">Sun</button>
+      </div>
+      <div id="clock">08:00</div>
+      <input id="hour-slider" type="range" min="0" max="1439" value="480" step="1" />
+      <div id="controls">
+        <button id="play-btn">▶ Play</button>
+        <span id="direction-label">morning inbound</span>
+      </div>
+      <div id="flow-scope-label">citywide flow</div>
+      <p class="hint">Zoom into an area to see its local flow; zoom back out for the citywide view.</p>
+      <div id="legend">
+        <p class="legend-heading">Stations — size = passenger volume</p>
+        <div class="legend-row">
+          <span class="swatch" style="background: rgb(230, 103, 103)"></span> More boarding
+        </div>
+        <div class="legend-row">
+          <span class="swatch" style="background: rgb(56, 56, 53)"></span> Balanced / quiet
+        </div>
+        <div class="legend-row">
+          <span class="swatch" style="background: rgb(57, 135, 229)"></span> More alighting
+        </div>
+        <p class="legend-heading">Flow lines — by transit mode</p>
+        <div class="legend-row"><span class="swatch metro"></span> Metro</div>
+        <div class="legend-row"><span class="swatch rail"></span> Rail</div>
+        <div class="legend-row"><span class="swatch bus"></span> Bus hub</div>
+        <div class="legend-row"><span class="swatch ferry"></span> Ferry</div>
+      </div>
+      <p class="disclaimer">
+        Station locations are real (OpenStreetMap). Hourly pulse values are a
+        modelled approximation, not live SL ridership data — see README.
+      </p>
+    </div>
+    <div id="trends-panel">
+      <h2>24h trend by mode</h2>
+      <div id="trend-chart-container"></div>
+      <table id="trend-table"></table>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

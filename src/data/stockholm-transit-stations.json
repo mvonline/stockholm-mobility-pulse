@@ -1,0 +1,2975 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9881616,
+59.3156252
+]
+},
+"properties": {
+"name": "Ekensberg",
+"mode": "ferry",
+"dist_km": 4.36
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0575007,
+59.3298746
+]
+},
+"properties": {
+"name": "Stockholm Central",
+"mode": "rail",
+"dist_km": 0.13
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8981821,
+59.3836259
+]
+},
+"properties": {
+"name": "Spånga",
+"mode": "rail",
+"dist_km": 10.85
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0616372,
+59.3244822
+]
+},
+"properties": {
+"name": "Riddarholmen",
+"mode": "ferry",
+"dist_km": 0.71
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0510256,
+59.3650702
+]
+},
+"properties": {
+"name": "Universitetet",
+"mode": "bus",
+"dist_km": 3.85
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0706402,
+59.3465554
+]
+},
+"properties": {
+"name": "Stockholms östra",
+"mode": "rail",
+"dist_km": 1.88
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0471755,
+59.3920835
+]
+},
+"properties": {
+"name": "Mörby",
+"mode": "bus",
+"dist_km": 6.86
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0588547,
+59.3981659
+]
+},
+"properties": {
+"name": "Djursholms Ösby",
+"mode": "rail",
+"dist_km": 7.5
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.060477,
+59.4050238
+]
+},
+"properties": {
+"name": "Bråvallavägen",
+"mode": "rail",
+"dist_km": 8.26
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0437704,
+59.3848157
+]
+},
+"properties": {
+"name": "Stocksund",
+"mode": "bus",
+"dist_km": 6.08
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1494507,
+59.3068619
+]
+},
+"properties": {
+"name": "Saltsjö-Järla",
+"mode": "rail",
+"dist_km": 5.77
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1779447,
+59.3055875
+]
+},
+"properties": {
+"name": "Storängen",
+"mode": "rail",
+"dist_km": 7.3
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9623283,
+59.4090639
+]
+},
+"properties": {
+"name": "Helenelund",
+"mode": "rail",
+"dist_km": 10.29
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0708628,
+59.3457935
+]
+},
+"properties": {
+"name": "Tekniska högskolan",
+"mode": "metro",
+"dist_km": 1.81
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.012769,
+59.2625476
+]
+},
+"properties": {
+"name": "Hagsätra",
+"mode": "metro",
+"dist_km": 8.02
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9967712,
+59.2542042
+]
+},
+"properties": {
+"name": "Stuvsta",
+"mode": "rail",
+"dist_km": 9.21
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8699083,
+59.2576502
+]
+},
+"properties": {
+"name": "Slagsta",
+"mode": "ferry",
+"dist_km": 13.47
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1154858,
+59.291204
+]
+},
+"properties": {
+"name": "Björkhagen",
+"mode": "metro",
+"dist_km": 5.43
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0728765,
+59.4107126
+]
+},
+"properties": {
+"name": "Altorp",
+"mode": "bus",
+"dist_km": 8.93
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0678065,
+59.3998224
+]
+},
+"properties": {
+"name": "Vendevägen",
+"mode": "bus",
+"dist_km": 7.7
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0739582,
+59.4040239
+]
+},
+"properties": {
+"name": "Östberga",
+"mode": "bus",
+"dist_km": 8.2
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0575942,
+59.41272
+]
+},
+"properties": {
+"name": "Djursholms Ekeby",
+"mode": "rail",
+"dist_km": 9.12
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0096279,
+59.3664864
+]
+},
+"properties": {
+"name": "Solna",
+"mode": "rail",
+"dist_km": 4.87
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9216691,
+59.2857597
+]
+},
+"properties": {
+"name": "Sätra",
+"mode": "metro",
+"dist_km": 9.26
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0945212,
+59.324008
+]
+},
+"properties": {
+"name": "Allmänna gränd",
+"mode": "ferry",
+"dist_km": 2.14
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0892022,
+59.3249862
+]
+},
+"properties": {
+"name": "Skeppsholmen",
+"mode": "ferry",
+"dist_km": 1.82
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1989196,
+59.3005075
+]
+},
+"properties": {
+"name": "Saltsjö-Duvnäs",
+"mode": "rail",
+"dist_km": 8.61
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.059045,
+59.3278071
+]
+},
+"properties": {
+"name": "Drottingholm, Mälarlunch",
+"mode": "ferry",
+"dist_km": 0.32
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0593041,
+59.3278397
+]
+},
+"properties": {
+"name": "Drottingholm, Mälarlunch",
+"mode": "ferry",
+"dist_km": 0.32
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0595342,
+59.3278676
+]
+},
+"properties": {
+"name": "Birka, Mälarparty",
+"mode": "ferry",
+"dist_km": 0.32
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0598031,
+59.3278818
+]
+},
+"properties": {
+"name": "Birka skoltrafik",
+"mode": "ferry",
+"dist_km": 0.32
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1616935,
+59.3050962
+]
+},
+"properties": {
+"name": "Lillängen",
+"mode": "rail",
+"dist_km": 6.48
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0455108,
+59.3434553
+]
+},
+"properties": {
+"name": "Stockholm Odenplan",
+"mode": "rail",
+"dist_km": 1.61
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0236623,
+59.3107107
+]
+},
+"properties": {
+"name": "Liljeholmen",
+"mode": "bus",
+"dist_km": 3.0
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9334371,
+59.2947832
+]
+},
+"properties": {
+"name": "Bredäng",
+"mode": "metro",
+"dist_km": 8.17
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0748531,
+59.3270825
+]
+},
+"properties": {
+"name": "Hop-on Hop-off",
+"mode": "ferry",
+"dist_km": 0.98
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0003755,
+59.3807703
+]
+},
+"properties": {
+"name": "Ulriksdal",
+"mode": "rail",
+"dist_km": 6.49
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9779191,
+59.294998
+]
+},
+"properties": {
+"name": "Hägerstensåsen",
+"mode": "metro",
+"dist_km": 6.08
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9718708,
+59.3607417
+]
+},
+"properties": {
+"name": "Sundbyberg",
+"mode": "rail",
+"dist_km": 5.97
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1191381,
+59.3434204
+]
+},
+"properties": {
+"name": "Frihamnsterminalen",
+"mode": "ferry",
+"dist_km": 3.69
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0887506,
+59.3177003
+]
+},
+"properties": {
+"name": "Viking Line Stockholm",
+"mode": "ferry",
+"dist_km": 2.22
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0549019,
+59.3322407
+]
+},
+"properties": {
+"name": "Stockholm Cityterminalen",
+"mode": "bus",
+"dist_km": 0.29
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0430573,
+59.2637643
+]
+},
+"properties": {
+"name": "Högdalen",
+"mode": "metro",
+"dist_km": 7.5
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9067517,
+59.2769204
+]
+},
+"properties": {
+"name": "Skärholmen",
+"mode": "metro",
+"dist_km": 10.51
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8836637,
+59.2650802
+]
+},
+"properties": {
+"name": "Vårby gård",
+"mode": "metro",
+"dist_km": 12.35
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9537633,
+59.3364679
+]
+},
+"properties": {
+"name": "Abrahamsberg",
+"mode": "metro",
+"dist_km": 6.01
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9132189,
+59.4155814
+]
+},
+"properties": {
+"name": "Akalla",
+"mode": "metro",
+"dist_km": 12.54
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9822792,
+59.3334008
+]
+},
+"properties": {
+"name": "Alvik",
+"mode": "metro",
+"dist_km": 4.37
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0023923,
+59.3065758
+]
+},
+"properties": {
+"name": "Aspudden",
+"mode": "metro",
+"dist_km": 4.19
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9744141,
+59.3043246
+]
+},
+"properties": {
+"name": "Axelsberg",
+"mode": "metro",
+"dist_km": 5.63
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.13134,
+59.2761858
+]
+},
+"properties": {
+"name": "Bagarmossen",
+"mode": "metro",
+"dist_km": 7.32
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0495879,
+59.2703049
+]
+},
+"properties": {
+"name": "Bandhagen",
+"mode": "metro",
+"dist_km": 6.74
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0374037,
+59.3807025
+]
+},
+"properties": {
+"name": "Bergshamra",
+"mode": "metro",
+"dist_km": 5.69
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8826992,
+59.3484727
+]
+},
+"properties": {
+"name": "Blackeberg",
+"mode": "metro",
+"dist_km": 10.2
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0911605,
+59.2905028
+]
+},
+"properties": {
+"name": "Blåsut",
+"mode": "metro",
+"dist_km": 4.83
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9396936,
+59.3382828
+]
+},
+"properties": {
+"name": "Brommaplan",
+"mode": "metro",
+"dist_km": 6.82
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.041963,
+59.3909508
+]
+},
+"properties": {
+"name": "Danderyds sjukhus",
+"mode": "metro",
+"dist_km": 6.77
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9643034,
+59.3675623
+]
+},
+"properties": {
+"name": "Duvbo",
+"mode": "metro",
+"dist_km": 6.76
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0702041,
+59.2892869
+]
+},
+"properties": {
+"name": "Enskede gård",
+"mode": "metro",
+"dist_km": 4.65
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0310548,
+59.3329484
+]
+},
+"properties": {
+"name": "Fridhemsplan",
+"mode": "metro",
+"dist_km": 1.61
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.964876,
+59.2864677
+]
+},
+"properties": {
+"name": "Fruängen",
+"mode": "metro",
+"dist_km": 7.27
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0670022,
+59.3233049
+]
+},
+"properties": {
+"name": "Gamla stan",
+"mode": "metro",
+"dist_km": 0.94
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0767849,
+59.2940576
+]
+},
+"properties": {
+"name": "Globen",
+"mode": "metro",
+"dist_km": 4.2
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0820785,
+59.2636202
+]
+},
+"properties": {
+"name": "Gubbängen",
+"mode": "metro",
+"dist_km": 7.57
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0806392,
+59.2995292
+]
+},
+"properties": {
+"name": "Gullmarsplan",
+"mode": "metro",
+"dist_km": 3.68
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.969111,
+59.3744594
+]
+},
+"properties": {
+"name": "Hallonbergen",
+"mode": "metro",
+"dist_km": 7.05
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1043275,
+59.294805
+]
+},
+"properties": {
+"name": "Hammarbyhöjden",
+"mode": "metro",
+"dist_km": 4.75
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0367108,
+59.3164202
+]
+},
+"properties": {
+"name": "Hornstull",
+"mode": "metro",
+"dist_km": 2.03
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9286653,
+59.4081848
+]
+},
+"properties": {
+"name": "Husby",
+"mode": "metro",
+"dist_km": 11.35
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9870728,
+59.3496589
+]
+},
+"properties": {
+"name": "Huvudsta",
+"mode": "metro",
+"dist_km": 4.6
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0828456,
+59.2573192
+]
+},
+"properties": {
+"name": "Hökarängen",
+"mode": "metro",
+"dist_km": 8.27
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0632652,
+59.3358309
+]
+},
+"properties": {
+"name": "Hötorget",
+"mode": "metro",
+"dist_km": 0.62
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8937453,
+59.3459382
+]
+},
+"properties": {
+"name": "Islandstorget",
+"mode": "metro",
+"dist_km": 9.53
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8578532,
+59.3679477
+]
+},
+"properties": {
+"name": "Johannelund",
+"mode": "metro",
+"dist_km": 12.14
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0922947,
+59.3397516
+]
+},
+"properties": {
+"name": "Karlaplan",
+"mode": "metro",
+"dist_km": 2.13
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.071054,
+59.3308394
+]
+},
+"properties": {
+"name": "Kungsträdgården",
+"mode": "metro",
+"dist_km": 0.68
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9424221,
+59.4031236
+]
+},
+"properties": {
+"name": "Kista",
+"mode": "metro",
+"dist_km": 10.42
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0041091,
+59.3325611
+]
+},
+"properties": {
+"name": "Kristineberg",
+"mode": "metro",
+"dist_km": 3.13
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1146325,
+59.2841561
+]
+},
+"properties": {
+"name": "Kärrtorp",
+"mode": "metro",
+"dist_km": 6.06
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.023132,
+59.3107439
+]
+},
+"properties": {
+"name": "Liljeholmen",
+"mode": "metro",
+"dist_km": 3.01
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0604746,
+59.3171154
+]
+},
+"properties": {
+"name": "Mariatorget",
+"mode": "metro",
+"dist_km": 1.51
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0732073,
+59.3151746
+]
+},
+"properties": {
+"name": "Medborgarplatsen",
+"mode": "metro",
+"dist_km": 1.9
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0109969,
+59.3016109
+]
+},
+"properties": {
+"name": "Midsommarkransen",
+"mode": "metro",
+"dist_km": 4.23
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9557402,
+59.3004959
+]
+},
+"properties": {
+"name": "Mälarhöjden",
+"mode": "metro",
+"dist_km": 6.76
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0363962,
+59.3985848
+]
+},
+"properties": {
+"name": "Mörby centrum",
+"mode": "metro",
+"dist_km": 7.66
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9817921,
+59.3675751
+]
+},
+"properties": {
+"name": "Näckrosen",
+"mode": "metro",
+"dist_km": 6.0
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0479301,
+59.3429891
+]
+},
+"properties": {
+"name": "Odenplan",
+"mode": "metro",
+"dist_km": 1.51
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9283805,
+59.3882541
+]
+},
+"properties": {
+"name": "Rinkeby",
+"mode": "metro",
+"dist_km": 9.79
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9407168,
+59.3755828
+]
+},
+"properties": {
+"name": "Rissne",
+"mode": "metro",
+"dist_km": 8.36
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1023962,
+59.3573561
+]
+},
+"properties": {
+"name": "Ropsten",
+"mode": "metro",
+"dist_km": 3.85
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8818481,
+59.3549132
+]
+},
+"properties": {
+"name": "Råcksta",
+"mode": "metro",
+"dist_km": 10.4
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0442551,
+59.3301504
+]
+},
+"properties": {
+"name": "Rådhuset",
+"mode": "metro",
+"dist_km": 0.84
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0590682,
+59.3402737
+]
+},
+"properties": {
+"name": "Rådmansgatan",
+"mode": "metro",
+"dist_km": 1.06
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0284454,
+59.2566889
+]
+},
+"properties": {
+"name": "Rågsved",
+"mode": "metro",
+"dist_km": 8.41
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0919812,
+59.2856892
+]
+},
+"properties": {
+"name": "Sandsborg",
+"mode": "metro",
+"dist_km": 5.34
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0372227,
+59.3405394
+]
+},
+"properties": {
+"name": "Sankt Eriksplan",
+"mode": "metro",
+"dist_km": 1.65
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.075958,
+59.308699
+]
+},
+"properties": {
+"name": "Skanstull",
+"mode": "metro",
+"dist_km": 2.63
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.132987,
+59.2664056
+]
+},
+"properties": {
+"name": "Skarpnäck",
+"mode": "metro",
+"dist_km": 8.29
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0953984,
+59.2786934
+]
+},
+"properties": {
+"name": "Skogskyrkogården",
+"mode": "metro",
+"dist_km": 6.14
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0899019,
+59.2955761
+]
+},
+"properties": {
+"name": "Skärmarbrink",
+"mode": "metro",
+"dist_km": 4.28
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0722002,
+59.3193166
+]
+},
+"properties": {
+"name": "Slussen",
+"mode": "metro",
+"dist_km": 1.47
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0702825,
+59.2829955
+]
+},
+"properties": {
+"name": "Sockenplan",
+"mode": "metro",
+"dist_km": 5.34
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9978246,
+59.3595058
+]
+},
+"properties": {
+"name": "Solna centrum",
+"mode": "metro",
+"dist_km": 4.73
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9731887,
+59.3544635
+]
+},
+"properties": {
+"name": "Solna strand",
+"mode": "metro",
+"dist_km": 5.54
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.080447,
+59.3422852
+]
+},
+"properties": {
+"name": "Stadion",
+"mode": "metro",
+"dist_km": 1.77
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0158768,
+59.3376197
+]
+},
+"properties": {
+"name": "Stadshagen",
+"mode": "metro",
+"dist_km": 2.57
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9660645,
+59.3345554
+]
+},
+"properties": {
+"name": "Stora mossen",
+"mode": "metro",
+"dist_km": 5.29
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.055816,
+59.2746446
+]
+},
+"properties": {
+"name": "Stureby",
+"mode": "metro",
+"dist_km": 6.24
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9724502,
+59.3606718
+]
+},
+"properties": {
+"name": "Sundbybergs centrum",
+"mode": "metro",
+"dist_km": 5.94
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0671282,
+59.2774915
+]
+},
+"properties": {
+"name": "Svedmyra",
+"mode": "metro",
+"dist_km": 5.93
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.060944,
+59.3318941
+]
+},
+"properties": {
+"name": "T-Centralen",
+"mode": "metro",
+"dist_km": 0.17
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0860589,
+59.2715291
+]
+},
+"properties": {
+"name": "Tallkrogen",
+"mode": "metro",
+"dist_km": 6.76
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9981996,
+59.2983614
+]
+},
+"properties": {
+"name": "Telefonplan",
+"mode": "metro",
+"dist_km": 4.99
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8996949,
+59.3947666
+]
+},
+"properties": {
+"name": "Tensta",
+"mode": "metro",
+"dist_km": 11.5
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0143186,
+59.3314466
+]
+},
+"properties": {
+"name": "Thorildsplan",
+"mode": "metro",
+"dist_km": 2.54
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.054597,
+59.3652019
+]
+},
+"properties": {
+"name": "Universitetet",
+"mode": "metro",
+"dist_km": 3.84
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8708429,
+59.3639335
+]
+},
+"properties": {
+"name": "Vällingby",
+"mode": "metro",
+"dist_km": 11.29
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.966692,
+59.2913152
+]
+},
+"properties": {
+"name": "Västertorp",
+"mode": "metro",
+"dist_km": 6.83
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0038714,
+59.347353
+]
+},
+"properties": {
+"name": "Västra skogen",
+"mode": "metro",
+"dist_km": 3.64
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8906504,
+59.2760105
+]
+},
+"properties": {
+"name": "Vårberg",
+"mode": "metro",
+"dist_km": 11.33
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0491884,
+59.3178312
+]
+},
+"properties": {
+"name": "Zinkensdamm",
+"mode": "metro",
+"dist_km": 1.54
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9074126,
+59.3418894
+]
+},
+"properties": {
+"name": "Ängbyplan",
+"mode": "metro",
+"dist_km": 8.69
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9242192,
+59.3421394
+]
+},
+"properties": {
+"name": "Åkeshov",
+"mode": "metro",
+"dist_km": 7.75
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9877014,
+59.3053364
+]
+},
+"properties": {
+"name": "Örnsberg",
+"mode": "metro",
+"dist_km": 4.94
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0776894,
+59.3354775
+]
+},
+"properties": {
+"name": "Östermalmstorg",
+"mode": "metro",
+"dist_km": 1.18
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0988773,
+59.3458768
+]
+},
+"properties": {
+"name": "Gärdet",
+"mode": "metro",
+"dist_km": 2.82
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9845687,
+59.3165431
+]
+},
+"properties": {
+"name": "Stora Essingen",
+"mode": "ferry",
+"dist_km": 4.51
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0942741,
+59.324222
+]
+},
+"properties": {
+"name": "Allmänna gränd",
+"mode": "ferry",
+"dist_km": 2.12
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0580091,
+59.3277368
+]
+},
+"properties": {
+"name": "Klara Mälarstrand",
+"mode": "ferry",
+"dist_km": 0.34
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0086478,
+59.3231203
+]
+},
+"properties": {
+"name": "Lilla Essingen",
+"mode": "ferry",
+"dist_km": 2.98
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0589031,
+59.3319942
+]
+},
+"properties": {
+"name": "Stockholm City",
+"mode": "rail",
+"dist_km": 0.14
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0605613,
+59.3133461
+]
+},
+"properties": {
+"name": "Stockholms södra",
+"mode": "rail",
+"dist_km": 1.93
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.011089,
+59.2785472
+]
+},
+"properties": {
+"name": "Älvsjö",
+"mode": "rail",
+"dist_km": 6.41
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9795446,
+59.3594181
+]
+},
+"properties": {
+"name": "Solna Business Park",
+"mode": "bus",
+"dist_km": 5.53
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0557318,
+59.3322085
+]
+},
+"properties": {
+"name": "Stockholm Central",
+"mode": "rail",
+"dist_km": 0.25
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0280784,
+59.2996092
+]
+},
+"properties": {
+"name": "Årstaberg",
+"mode": "rail",
+"dist_km": 3.88
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0801165,
+59.2921287
+]
+},
+"properties": {
+"name": "Slakthusområdet",
+"mode": "metro",
+"dist_km": 4.45
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.086468,
+59.3159805
+]
+},
+"properties": {
+"name": "Sofia",
+"mode": "metro",
+"dist_km": 2.26
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.091709,
+59.306079
+]
+},
+"properties": {
+"name": "Hammarby kanal",
+"mode": "metro",
+"dist_km": 3.3
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1242603,
+59.3064993
+]
+},
+"properties": {
+"name": "Sickla",
+"mode": "metro",
+"dist_km": 4.57
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1487167,
+59.3081011
+]
+},
+"properties": {
+"name": "Järla",
+"mode": "metro",
+"dist_km": 5.67
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1652829,
+59.3119938
+]
+},
+"properties": {
+"name": "Nacka Centrum",
+"mode": "metro",
+"dist_km": 6.37
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9855322,
+59.3288104
+]
+},
+"properties": {
+"name": "Alviks Strand",
+"mode": "ferry",
+"dist_km": 4.18
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9691441,
+59.3539218
+]
+},
+"properties": {
+"name": "Solna Strand",
+"mode": "ferry",
+"dist_km": 5.72
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.004668,
+59.339977
+]
+},
+"properties": {
+"name": "Hornsbergs Strand",
+"mode": "ferry",
+"dist_km": 3.25
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0088856,
+59.3232809
+]
+},
+"properties": {
+"name": "Lilla Essingen",
+"mode": "ferry",
+"dist_km": 2.97
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8643513,
+59.4051955
+]
+},
+"properties": {
+"name": "Barkarby",
+"mode": "rail",
+"dist_km": 13.8
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8750218,
+59.2628274
+]
+},
+"properties": {
+"name": "Vårby brygga",
+"mode": "ferry",
+"dist_km": 12.89
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1210403,
+59.3068416
+]
+},
+"properties": {
+"name": "Sickla",
+"mode": "rail",
+"dist_km": 4.4
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1305273,
+59.3065684
+]
+},
+"properties": {
+"name": "Nacka",
+"mode": "rail",
+"dist_km": 4.86
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1084004,
+59.3121307
+]
+},
+"properties": {
+"name": "Henriksdal",
+"mode": "rail",
+"dist_km": 3.48
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0766001,
+59.294188
+]
+},
+"properties": {
+"name": "Globen",
+"mode": "bus",
+"dist_km": 4.18
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0244929,
+59.3108083
+]
+},
+"properties": {
+"name": "Liljeholmen",
+"mode": "bus",
+"dist_km": 2.96
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0635659,
+59.2932607
+]
+},
+"properties": {
+"name": "Linde",
+"mode": "bus",
+"dist_km": 4.17
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0880398,
+59.302681
+]
+},
+"properties": {
+"name": "Mårtensdal",
+"mode": "bus",
+"dist_km": 3.52
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0959033,
+59.3041769
+]
+},
+"properties": {
+"name": "Luma",
+"mode": "bus",
+"dist_km": 3.61
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9697222,
+59.3427535
+]
+},
+"properties": {
+"name": "Johannesfred",
+"mode": "bus",
+"dist_km": 5.24
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9800715,
+59.3333167
+]
+},
+"properties": {
+"name": "Alvik",
+"mode": "bus",
+"dist_km": 4.49
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9821891,
+59.3288853
+]
+},
+"properties": {
+"name": "Alviks strand",
+"mode": "bus",
+"dist_km": 4.37
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9930574,
+59.3247681
+]
+},
+"properties": {
+"name": "Stora Essingen",
+"mode": "bus",
+"dist_km": 3.8
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.962102,
+59.350283
+]
+},
+"properties": {
+"name": "Norra Ulvsunda",
+"mode": "bus",
+"dist_km": 5.92
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9569776,
+59.3538393
+]
+},
+"properties": {
+"name": "Bromma Blocks",
+"mode": "bus",
+"dist_km": 6.34
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9467839,
+59.3570302
+]
+},
+"properties": {
+"name": "Bromma flygplats",
+"mode": "bus",
+"dist_km": 7.01
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9612796,
+59.3558883
+]
+},
+"properties": {
+"name": "Karlsbodavägen",
+"mode": "bus",
+"dist_km": 6.21
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0802406,
+59.2995661
+]
+},
+"properties": {
+"name": "Gullmarsplan",
+"mode": "bus",
+"dist_km": 3.66
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0255738,
+59.3058733
+]
+},
+"properties": {
+"name": "Årstadal",
+"mode": "bus",
+"dist_km": 3.35
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.103614,
+59.3027635
+]
+},
+"properties": {
+"name": "Sickla kaj",
+"mode": "bus",
+"dist_km": 4.0
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1088443,
+59.3062481
+]
+},
+"properties": {
+"name": "Sickla udde",
+"mode": "bus",
+"dist_km": 3.92
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0084881,
+59.3638738
+]
+},
+"properties": {
+"name": "Solna station",
+"mode": "bus",
+"dist_km": 4.67
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9961386,
+59.3613147
+]
+},
+"properties": {
+"name": "Solna centrum",
+"mode": "bus",
+"dist_km": 4.93
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.969757,
+59.3610492
+]
+},
+"properties": {
+"name": "Sundbybergs centrum",
+"mode": "bus",
+"dist_km": 6.09
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9629952,
+59.3606972
+]
+},
+"properties": {
+"name": "Bällsta bro",
+"mode": "bus",
+"dist_km": 6.39
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0106392,
+59.3158265
+]
+},
+"properties": {
+"name": "Gröndal",
+"mode": "bus",
+"dist_km": 3.21
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0181119,
+59.3141977
+]
+},
+"properties": {
+"name": "Trekanten",
+"mode": "bus",
+"dist_km": 2.96
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0296782,
+59.2992422
+]
+},
+"properties": {
+"name": "Årstaberg",
+"mode": "bus",
+"dist_km": 3.88
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0395226,
+59.2963437
+]
+},
+"properties": {
+"name": "Årstafältet",
+"mode": "bus",
+"dist_km": 3.98
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0484678,
+59.2950351
+]
+},
+"properties": {
+"name": "Valla torg",
+"mode": "bus",
+"dist_km": 4.01
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1207543,
+59.3068419
+]
+},
+"properties": {
+"name": "Sickla",
+"mode": "bus",
+"dist_km": 4.39
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.0440806,
+59.3261849
+]
+},
+"properties": {
+"name": "Zeam",
+"mode": "ferry",
+"dist_km": 0.99
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1460043,
+59.3505432
+]
+},
+"properties": {
+"name": "Larsberg",
+"mode": "bus",
+"dist_km": 5.4
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1177996,
+59.3619491
+]
+},
+"properties": {
+"name": "Torsvik/Millesgården",
+"mode": "bus",
+"dist_km": 4.81
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1379675,
+59.354114
+]
+},
+"properties": {
+"name": "Bodal",
+"mode": "rail",
+"dist_km": 5.17
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1326143,
+59.3570371
+]
+},
+"properties": {
+"name": "Baggeby",
+"mode": "bus",
+"dist_km": 5.09
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1564894,
+59.3462785
+]
+},
+"properties": {
+"name": "AGA",
+"mode": "rail",
+"dist_km": 5.79
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1038132,
+59.358131
+]
+},
+"properties": {
+"name": "Ropsten",
+"mode": "rail",
+"dist_km": 3.97
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1937349,
+59.3442695
+]
+},
+"properties": {
+"name": "Högberga",
+"mode": "bus",
+"dist_km": 7.78
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1797867,
+59.3444268
+]
+},
+"properties": {
+"name": "Kottla",
+"mode": "bus",
+"dist_km": 7.01
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+18.1702615,
+59.3433597
+]
+},
+"properties": {
+"name": "Skärsätra",
+"mode": "bus",
+"dist_km": 6.46
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9737709,
+59.3249822
+]
+},
+"properties": {
+"name": "Klövervägen",
+"mode": "bus",
+"dist_km": 4.88
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9641592,
+59.3208926
+]
+},
+"properties": {
+"name": "Smedslätten",
+"mode": "bus",
+"dist_km": 5.49
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9742162,
+59.3290481
+]
+},
+"properties": {
+"name": "Alléparken",
+"mode": "bus",
+"dist_km": 4.82
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9184034,
+59.3287334
+]
+},
+"properties": {
+"name": "Nockeby",
+"mode": "bus",
+"dist_km": 7.98
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9400811,
+59.3233275
+]
+},
+"properties": {
+"name": "Höglandstorget",
+"mode": "bus",
+"dist_km": 6.8
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9352719,
+59.3279125
+]
+},
+"properties": {
+"name": "Olovslund",
+"mode": "bus",
+"dist_km": 7.03
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9282425,
+59.329046
+]
+},
+"properties": {
+"name": "Nockeby torg",
+"mode": "bus",
+"dist_km": 7.42
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9520383,
+59.3206202
+]
+},
+"properties": {
+"name": "Ålstens gård",
+"mode": "bus",
+"dist_km": 6.18
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.9564774,
+59.3234492
+]
+},
+"properties": {
+"name": "Ålstensgatan",
+"mode": "bus",
+"dist_km": 5.88
+}
+},
+{
+"type": "Feature",
+"geometry": {
+"type": "Point",
+"coordinates": [
+17.8882185,
+59.396599
+]
+},
+"properties": {
+"name": "Hjulsta",
+"mode": "metro",
+"dist_km": 12.14
+}
+}
+]
+}
